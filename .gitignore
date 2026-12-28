@@ -1,0 +1,32 @@
+# ESP-IDF build output
+build/
+
+# ESP-IDF configuration
+sdkconfig
+sdkconfig.old
+
+# Managed components (generated/downloaded)
+managed_components/
+
+# ESP-IDF generated files
+dependencies.lock
+
+# Eclipse / Espressif IDE workspace files
+.metadata/
+.settings/
+.project
+.cproject
+*.launch
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# OS-generated files
+.DS_Store
+Thumbs.db

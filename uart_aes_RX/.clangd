@@ -1,0 +1,4 @@
+CompileFlags:
+  CompilationDatabase: D:\Espressif-IDE\Abhirama_Workspace\uart_aes_RX\build
+  Remove: [-m*, -f*]
+  BuiltinHeaders: QueryDriver
