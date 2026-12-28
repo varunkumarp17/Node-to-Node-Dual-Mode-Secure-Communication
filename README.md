@@ -1,4 +1,4 @@
-# Node-to-Node Dual-Mode Secure Communication Architecture
+# Node-to-Node Dual-Mode Secure BLE Communication Architecture
 
 An ESP32-based secure communication system that combines **Bluetooth Low Energy (BLE)** for key exchange with **UART** for encrypted data transfer. The project uses **ECDH** to establish a shared secret between nodes and **AES-128** to protect DHT22 sensor telemetry.
 
